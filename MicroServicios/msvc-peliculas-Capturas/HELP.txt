@@ -1,0 +1,4 @@
+#Usar password en vacia si usas laragon
+para cualquier otra base de datos que tengo contra que sea la misma.
+
+#Uso de Swagger http://localhost:8001/swagger-ui/index.html
